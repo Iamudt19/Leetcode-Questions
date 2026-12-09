@@ -46,24 +46,22 @@ Output: 2
 ```plaintext
 class Solution {
     public int jump(int[] nums) {
-        int s=0;
-        if(nums.length==1){
-            return 0;
-        }
-        if(nums.length==2){
-            return 1;
-        }
-        for(int i=0;i<nums.length;i++){
-            int j=i;
-            while(j<nums.length){
-                j+=nums[i];
-                s++;
-                if(j==nums.length-1){
-                    return s;
-                }
+
+        int jumps = 0;
+        int farthest = 0;
+        int end = 0;
+
+        for (int i = 0; i < nums.length - 1; i++) {
+
+            farthest = Math.max(farthest, i + nums[i]);
+
+            if (i == end) {
+                jumps++;
+                end = farthest;
             }
         }
-        return s;
+
+        return jumps;
     }
 }
 ```
