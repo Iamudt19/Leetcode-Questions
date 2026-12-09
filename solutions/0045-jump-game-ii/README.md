@@ -1,7 +1,7 @@
 # LeetCode #45 - Jump Game II
 
 - **Difficulty:** Medium
-- **Language:** Java
+- **Language:** Text
 - **Runtime:** N/A
 - **Memory:** N/A
 - **Date:** Dec 10, 2026
@@ -43,11 +43,14 @@ Output: 2
 
 ## Solution
 
-```java
+```plaintext
 class Solution {
     public int jump(int[] nums) {
         int s=0;
         if(nums.length==1){
+            return 0;
+        }
+        if(nums.length==2){
             return 1;
         }
         for(int i=0;i<nums.length;i++){
