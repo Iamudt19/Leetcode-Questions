@@ -2,7 +2,7 @@ class Solution {
     public int jump(int[] nums) {
         int s=0;
         if(nums.length==1){
-            return 1;
+            return 0;
         }
         for(int i=0;i<nums.length;i++){
             int j=i;
