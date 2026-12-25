@@ -1,6 +1,8 @@
 class Solution {
     public int flipLights(int n, int presses) {
-        
+        if(presses>n){
+            return presses;
+        }
         return n+presses;
         
     }
