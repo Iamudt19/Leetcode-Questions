@@ -1,7 +1,7 @@
 # LeetCode #672 - Bulb Switcher II
 
 - **Difficulty:** Medium
-- **Language:** Java
+- **Language:** Text
 - **Runtime:** N/A
 - **Memory:** N/A
 - **Date:** Dec 25, 2026
@@ -67,11 +67,11 @@ Explanation: Status can be:
 
 ## Solution
 
-```java
+```plaintext
 class Solution {
     public int flipLights(int n, int presses) {
-        if(n<=1){
-            return 2;
+        if(presses>n){
+            return presses;
         }
         return n+presses;
         
