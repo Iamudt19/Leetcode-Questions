@@ -1,9 +1,9 @@
 # LeetCode #672 - Bulb Switcher II
 
 - **Difficulty:** Medium
-- **Language:** Text
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Language:** Java
+- **Runtime:** 0 ms
+- **Memory:** 41.5 MB
 - **Date:** Dec 25, 2026
 - **Problem Link:** [LeetCode](https://leetcode.com/problems/bulb-switcher-ii/)
 - **Topics:** `Math` `Bit Manipulation` `Depth-First Search` `Breadth-First Search`
@@ -67,14 +67,30 @@ Explanation: Status can be:
 
 ## Solution
 
-```plaintext
+```java
 class Solution {
     public int flipLights(int n, int presses) {
-        if(presses>n){
-            return presses;
+        if (presses == 0) {
+            return 1;
         }
-        return n+presses;
-        
+
+        if (n == 1) {
+            return 2;
+        }
+
+        if (n == 2) {
+            return presses == 1 ? 3 : 4;
+        }
+
+        if (presses == 1) {
+            return 4;
+        }
+
+        if (presses == 2) {
+            return 7;
+        }
+
+        return 8;
     }
 }
 ```
